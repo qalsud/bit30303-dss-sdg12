@@ -1,0 +1,21 @@
+# OS / temp files
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+~$*
+.~lock.*
+
+# Auto-backup / temp
+*.tmp
+*.bak
+*.swp
+.vscode/
+.idea/
+
+# Large raw video recordings (upload/share via link instead; keep URL in video/)
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi

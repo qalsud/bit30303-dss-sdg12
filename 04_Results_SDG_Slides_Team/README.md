@@ -1,0 +1,74 @@
+# 04 — Results, SDG 12.2 & Slides / Presentation Team
+
+**Team members:** MUHAMMAD KHAIRUL IBAD BIN JIMA'AIN (CI250062) · MUHAMMAD IMAN MIKHAIL BIN HASHBULLAH (DI240028)  
+*If your group agreed a different team allocation, update this list.*
+
+**Owns:** Results/SDG narrative support + **presentation slides** + **video presentation pitch URL** — 10 presentation marks (clear explanation & appearance 4; team participation / all voices 4; communication & teamwork 2), plus prototype marks for SDG evaluation & what-if/recommendation.  
+**Due:** record video / prepare slides by **20 December 2026**; final submission **21 December 2026**.
+
+---
+
+## Files in this folder
+
+| File | Purpose |
+|---|---|
+| `BIT30303_DSS_Slides_Team_Brief.md` | Full slides & video brief — 10-member speaker assignments with names/matric, 11-slide plan, timing, script skeleton, chart specs, Q&A prep, recording & QA checklist. |
+| `slides/` | Save final deck here: `BIT30303_DSS_Presentation.pptx` / `.pdf`. |
+| `video/` | Save final video URL file (`BIT30303_DSS_Video_URL.txt`), backup notes/recording info. |
+| `../03_Mockup_Team/exports/` | Final mock-up PNGs for slide 10 and SDG scores (request by **18 Dec**). |
+| `../02_Model_Team/BIT30303_DSS_Model.xlsx` | Source of truth — use `Results_Summary` and `Scenarios`/`Sensitivity` sheets. |
+| `../01_Report_Team/BIT30303_DSS_Handover.md` | Full handover: Sections 1, 6 (SDG), 7 (what-if), 11 (pitch notes), Appendix C (golden numbers). |
+
+---
+
+## Speaker assignments (all 10 members speak in the video)
+
+| Slot | Name | Matric | Slides | Part | Time |
+|---:|---|---|---|---|---:|
+| 1 | NURUL SHUHADA AMYLEA BINTI NORASIKIN @ AMRULLAH | AI250082 | 1–2 | Opening, problem & objectives | 1:15 |
+| 2 | UMMU ALIFAH BINTI MOHAMAD ZAN | AI250214 | 3 | Dataset & preparation | 1:00 |
+| 3 | MUHAMMAD HAZROLIZWAN BIN HAMDAN | DI240095 | 4 | Criteria & weights | 1:00 |
+| 4 | MUHAMMAD HAIQAL BIN SUDERMAN | DI240056 | 5 | How the model works (Min–Max) | 1:00 |
+| 5 | MUHAMMAD DANIAL BIN SHAHARUDDIN | DI240034 | 6 | Results & ranking | 1:00 |
+| 6 | MUHAMMAD NOOR AZMEER BIN ABDUL HALIM | DI240013 | 7 | Why Route C? Comparison & trade-offs | 1:00 |
+| 7 | MUHAMMAD 'IZZAT BIN KHAIRUDIN | DI240020 | 8 | SDG 12.2 evaluation & evidence | 1:00 |
+| 8 | MUHAMMAD SYIMIR BIN SHAHRIL | DI240043 | 9 | Scenarios, sensitivity & limitations | 1:00 |
+| 9 | MUHAMMAD KHAIRUL IBAD BIN JIMA'AIN | CI250062 | 10 | DSS interface mock-up walkthrough | 1:00 |
+| 10 | MUHAMMAD IMAN MIKHAIL BIN HASHBULLAH | DI240028 | 11 | Limitations, conclusion & thank-you | 1:15 |
+
+**Total speaking time:** 10:30 (allow 10.5–11.5 min with transitions). Every member has one unique part and speaks once.
+
+---
+
+## Golden numbers to present (base case: weights 30/25/25/20, Min–Max, baseline Route A)
+
+- **Ranking:** **Route C 75.00 (Rank 1 — RECOMMENDED)**; Route B 54.44; Route A 6.86.
+- **Why C:** lowest fuel/passenger **0.06094 L** and cost/passenger **RM0.43750**; 100/100 on Resource Efficiency and Operating Cost; balanced demand/accessibility (50/50); 3,200 pax/day and 70,000 population.
+- **SDG vs baseline A:** fuel/pax **−5.2%**; cost/pax **−2.0%**; daily pax **+14.3%**; population **+12.9%** — **trade-off:** total daily fuel **+8.3%** (180→195 L), operating cost **+12.0%** (RM1,250→RM1,400).
+- **Vs Route B:** total fuel −17.0%, fuel/pax −6.6%, operating cost −12.5%, cost/pax −1.6%; **but** daily passengers −11.1%, population −10.3%.
+- **Scenarios:** C wins 4/6 (Base, Equal, SDG priority, Cost priority); B wins 2 when accessibility/demand priority (B 69.44 vs C 67.50) or demand-led (B 74.44 vs C 65.00).
+- **Sensitivity:** crossover ≈ **11.9%** Resource Efficiency weight; 10%: B 70.00 vs C 67.86; 15%: C 69.64 vs B 66.11.
+- **Caveat:** Ratio-to-Best check puts **Route B narrowly first: 97.69 vs Route C 94.66** (A 87.35) — disclose as limitation while justifying Min–Max as primary.
+- **Data honesty:** dataset is illustrative/synthetic from the BIT30303 SDG 12 course template, not official statistics; results are modelled estimates, not verified real-world SDG impact.
+
+---
+
+## What to do
+
+1. Read `BIT30303_DSS_Slides_Team_Brief.md` fully; confirm all 10 speakers know their slide, time and handoff line.
+2. Build the **11-slide deck** using the brief: title → problem/objectives → dataset → criteria/weights → model method → results → why C/trade-offs → SDG 12.2 evidence → scenarios/sensitivity/limitations → mock-up walkthrough → limitations/conclusion/thank you (+ optional references slide).
+3. Insert final mock-up PNGs in slide 10 once received from Mock-up Team (by 18 Dec); include route colours A amber/B blue/C green consistently.
+4. **Rehearse 19 Dec**; **record video 20 Dec** with all 10 members speaking (10–12 min, 16:9 1080p, clear audio, slides shared).
+5. Upload video with accessible URL (test in incognito), save URL in `video/BIT30303_DSS_Video_URL.txt`.
+6. Complete final QA checklist in brief Section 10; submit deck + video URL by **21 Dec 2026**.
+
+---
+
+## Checklist
+
+- [ ] Slides 1–11 built with exact numbers + data disclaimers on data slides
+- [ ] Mock-up collage (slide 10) inserted from `../03_Mockup_Team/exports/`
+- [ ] All 10 members confirmed speaker parts; names/matric listed on title/closing slides
+- [ ] Rehearsal done; handoffs smooth; timing 10–12 min
+- [ ] Video recorded (all 10 voices audible), uploaded, URL tested and saved
+- [ ] Final PPTX/PDF saved in `slides/`; handover to project lead by 21 Dec 2026
