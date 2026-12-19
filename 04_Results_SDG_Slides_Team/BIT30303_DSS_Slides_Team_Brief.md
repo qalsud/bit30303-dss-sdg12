@@ -29,16 +29,16 @@ Every member owns **one unique speaking part** and speaks **once** in the video;
 | 6 | MUHAMMAD NOOR AZMEER BIN ABDUL HALIM | DI240013 | 7 | Why Route C? Comparison & trade-offs | 1:00 |
 | 7 | MUHAMMAD 'IZZAT BIN KHAIRUDIN | DI240020 | 8 | SDG 12.2 evaluation & evidence | 1:00 |
 | 8 | MUHAMMAD SYIMIR BIN SHAHRIL | DI240043 | 9 | Scenarios, sensitivity & limitations | 1:00 |
-| 9 | MUHAMMAD KHAIRUL IBAD BIN JIMA'AIN | CI250062 | 10 | DSS interface mock-up walkthrough | 1:00 |
-| 10 | MUHAMMAD IMAN MIKHAIL BIN HASHBULLAH | DI240028 | 11 | Limitations, conclusion & thank-you | 1:15 |
+| 9 | MUHAMMAD KHAIRUL IBAD BIN JIMA'AIN | CI250062 | 10–12 | DSS mock-up walkthrough (Screens 1–2, 3–4, 5–6) | 1:30 |
+| 10 | MUHAMMAD IMAN MIKHAIL BIN HASHBULLAH | DI240028 | 13 | Recommendation, limitations & thank-you | 1:15 |
 
-**Total speaking time:** 10:15 + slide transitions ≈ **10.5–11 minutes**. If a member is absent on recording day, follow the lecturer's instructions and reassign their part before recording (do not remove anyone from the team list without approval).
+**Total speaking time:** ~11:00 with slide transitions. **Updated deck (19 Dec 2026):** final deck has **13 slides** — Slides 1–9 unchanged; Slides 10–12 are three larger mock-up slides (Screens 1–2, 3–4, 5–6); Slide 13 is Recommendation + Thank you/Q&A. If a member is absent on recording day, follow the lecturer's instructions and reassign their part before recording (do not remove anyone from the team list without approval).
 
 ---
 
 ## 1. What you must deliver (checklist)
 
-- [ ] Slides: **11 content slides + optional References slide** (16:9, consistent design, charts, exact numbers)
+- [ ] Slides: **13-slide improved deck** (16:9, consistent design, charts, exact numbers; mock-ups on slides 10–12; closing on slide 13)
 - [ ] **All 10 members** have a named speaking segment (~60–75 seconds each) and speak in the video
 - [ ] Presenter notes/script skeleton for each speaker (Section 5)
 - [ ] Video pitch recorded in landscape 1080p, clear audio, all 10 speakers audible
@@ -149,8 +149,10 @@ Gaps from best: Route C 0.00; Route B −20.56; Route A −68.14.
 | 7 | Why Route C? Comparison & trade-offs | Muhammad Noor Azmeer (DI240013) | 1:00 | C strong on both efficiency & cost (100/100); B strong on demand/accessibility (100/100) but fuel/pax worst (0) and cost score 22.22; A lowest on demand/access/cost. C lowest fuel/pax (0.06094) and cost/pax (RM0.43750); balanced coverage 3,200 pax, 70,000 pop. | Three-column comparison cards (C recommended, B coverage, A low totals) with key numbers |
 | 8 | SDG 12.2 evaluation & evidence | Muhammad 'Izzat (DI240020) | 1:00 | Target 12.2 quote. Primary evidence C vs baseline A: fuel/pax 0.06429→0.06094 (**−5.2%**), cost/pax 0.44643→0.43750 (**−2.0%**), daily pax +14.3%, population +12.9%. **Honest trade-offs:** total daily fuel +8.3% (180→195 L), operating cost +12.0% (1,250→1,400). Vs B: fuel/pax −6.6%, total fuel −17.0% but pax −11.1%, population −10.3%. Modelled estimate from illustrative data. | KPI change cards green (improvements) + amber (total fuel/cost); fuel/pax bar chart A/B/C |
 | 9 | What-if, scenarios & limitations | Muhammad Syimir (DI240043) | 1:00 | Six weight scenarios: C wins 4/6 (base 75, equal 75, SDG 82.5, cost 80); B wins accessibility & demand priority (B 69.44 vs C 67.50) and demand-led (B 74.44 vs C 65). Sensitivity: C stays first for Resource weight ≥ **≈11.9%**; at 10% B leads 70.00 vs 67.86. **Caveat:** Ratio-to-Best puts B narrowly first (97.69 vs 94.66); disclose as limitation. | Scenario mini-table (winner highlighted) + line chart of scores vs Resource weight with 11.9% crossover marker |
-| 10 | DSS interface mock-ups walkthrough | Muhammad Khairul Ibad (CI250062) | 1:00 | Explain static DSS concept: 6 screens flow Overview → Demographics → Alternatives → Scoring → SDG 12.2 → Recommendation/What-if. Show screens 1/4/5/6 collage; highlight weight controls + 100% check, formula transparency, recommendation with trade-offs, disclaimers; no database/functional app implied. | 6-screen mock-up collage (from Mock-up team) or 2×3 grid; arrows for flow |
-| 11 | Limitations, conclusion & thank you | Muhammad Iman Mikhail (DI240028) | 1:15 | Limitations: synthetic data; no capacity/occupancy, timetable, electricity/emissions; fuel-only proxy; Min–Max vs ratio sensitivity. Conclusion: under base weights & Min–Max, **Route C recommended (75.00)** for SDG 12.2 efficiency; **Route B runner-up** if coverage/demand priority; future evidence: APC counts, capacity, kWh/fuel telemetry, timetable, cost breakdown. Thank you + invite questions. List all 10 names + matric numbers. | 3-point takeaway boxes + recommendation card + “Thank you / Q&A” |
+| 10 | DSS interface — Data and Analysis | Muhammad Khairul Ibad (CI250062) | 0:25 | Static mock-ups Screen 1 (problem overview/data summary) and Screen 2 (demographic & passenger-demand analysis); values match Excel model; not a live system. | Two large mock-up images with captions |
+| 11 | DSS interface — Route Comparison and Scoring | Muhammad Khairul Ibad (CI250062) | 0:30 | Screen 3 (route alternatives & comparison) and Screen 4 (criteria, weights, 100% check, scores & ranking); explain transparent weighting and Route C rank 1. | Two large mock-up images with captions |
+| 12 | DSS interface — SDG 12.2 Evaluation and Recommendation | Muhammad Khairul Ibad (CI250062) | 0:35 | Screen 5 (SDG 12.2 baseline comparison/trade-offs) and Screen 6 (recommendation/scenarios/sensitivity); static mock-ups only. | Two large mock-up images with captions |
+| 13 | Recommendation, limitations & thank you | Muhammad Iman Mikhail (DI240028) | 1:15 | Recommendation Route C 75.00; limitations (synthetic data, no capacity/timetable/emissions, method/weight sensitivity, usability caveat); next-step data; thank you/Q&A; all 10 names/matric. | Recommendation card + limitations/next steps + Thank you / Q&A |
 
 **Total speaking time:** 0:20 (slide 1) + 0:55 (slide 2) + 8 × 1:00 (slides 3–10) + 1:15 (slide 11) = **10 min 30 s**; with slide transitions allow **10.5–11.5 min** (target 10–12 min). If your lecturer sets a shorter limit (e.g., 5–8 min), keep slides 1, 5, 6, 8, 9, 11 and have members combine/cut detail while still giving all 10 a brief voice (or use fast hand-offs); confirm the required duration with the lecturer first.
 

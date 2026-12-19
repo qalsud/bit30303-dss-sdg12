@@ -12,8 +12,10 @@
 
 | File | Purpose |
 |---|---|
-| `BIT30303_DSS_Slides_Team_Brief.md` | Full slides & video brief — 10-member speaker assignments with names/matric, 11-slide plan, timing, script skeleton, chart specs, Q&A prep, recording & QA checklist. |
-| `slides/` | Save final deck here: `BIT30303_DSS_Presentation.pptx` / `.pdf`. |
+| `BIT30303_DSS_Slides_Team_Brief.md` | Full slides & video brief — 10-member speaker assignments with names/matric, slide plan, timing, script skeleton, chart specs, Q&A prep, recording & QA checklist. |
+| `slides/BIT30303_DSS_Presentation_Improved.pptx` | **Improved 13-slide deck (19 Dec 2026)** — readable charts, large mock-up slides (Screens 1–2, 3–4, 5–6), fixed ending, updated speaker notes. |
+| `slides/CANVA_LINK.txt` | Editable Canva link for the improved deck. |
+| `slides/` | Save final deck/PDF here. |
 | `video/` | Save final video URL file (`BIT30303_DSS_Video_URL.txt`), backup notes/recording info. |
 | `../03_Mockup_Team/exports/` | Final mock-up PNGs for slide 10 and SDG scores (request by **18 Dec**). |
 | `../02_Model_Team/BIT30303_DSS_Model.xlsx` | Source of truth — use `Results_Summary` and `Scenarios`/`Sensitivity` sheets. |
@@ -33,10 +35,10 @@
 | 6 | MUHAMMAD NOOR AZMEER BIN ABDUL HALIM | DI240013 | 7 | Why Route C? Comparison & trade-offs | 1:00 |
 | 7 | MUHAMMAD 'IZZAT BIN KHAIRUDIN | DI240020 | 8 | SDG 12.2 evaluation & evidence | 1:00 |
 | 8 | MUHAMMAD SYIMIR BIN SHAHRIL | DI240043 | 9 | Scenarios, sensitivity & limitations | 1:00 |
-| 9 | MUHAMMAD KHAIRUL IBAD BIN JIMA'AIN | CI250062 | 10 | DSS interface mock-up walkthrough | 1:00 |
-| 10 | MUHAMMAD IMAN MIKHAIL BIN HASHBULLAH | DI240028 | 11 | Limitations, conclusion & thank-you | 1:15 |
+| 9 | MUHAMMAD KHAIRUL IBAD BIN JIMA'AIN | CI250062 | 10–12 | DSS mock-up walkthrough (Screens 1–2, 3–4, 5–6) | 1:30 |
+| 10 | MUHAMMAD IMAN MIKHAIL BIN HASHBULLAH | DI240028 | 13 | Recommendation, limitations & thank-you | 1:15 |
 
-**Total speaking time:** 10:30 (allow 10.5–11.5 min with transitions). Every member has one unique part and speaks once.
+**Total speaking time:** ~11:00 (allow 10.5–12 min with transitions). Every member has one unique part and speaks once. Deck now has **13 slides** (Slides 10–12 = mock-ups; Slide 13 = recommendation + closing).
 
 ---
 
@@ -56,8 +58,8 @@
 ## What to do
 
 1. Read `BIT30303_DSS_Slides_Team_Brief.md` fully; confirm all 10 speakers know their slide, time and handoff line.
-2. Build the **11-slide deck** using the brief: title → problem/objectives → dataset → criteria/weights → model method → results → why C/trade-offs → SDG 12.2 evidence → scenarios/sensitivity/limitations → mock-up walkthrough → limitations/conclusion/thank you (+ optional references slide).
-3. Insert final mock-up PNGs in slide 10 once received from Mock-up Team (by 18 Dec); include route colours A amber/B blue/C green consistently.
+2. Use the **improved 13-slide deck** `slides/BIT30303_DSS_Presentation_Improved.pptx` (or its editable Canva link in `slides/CANVA_LINK.txt`): title → problem/objectives → dataset → criteria/weights → model method → results → why C/trade-offs → SDG 12.2 evidence → scenarios/sensitivity → mock-ups (Slides 10–12) → recommendation/closing (Slide 13).
+3. Mock-up screens are already embedded in Slides 10–12; include route colours A amber/B blue/C green consistently. Confirm slide numbers/presenter notes before recording.
 4. **Rehearse 19 Dec**; **record video 20 Dec** with all 10 members speaking (10–12 min, 16:9 1080p, clear audio, slides shared).
 5. Upload video with accessible URL (test in incognito), save URL in `video/BIT30303_DSS_Video_URL.txt`.
 6. Complete final QA checklist in brief Section 10; submit deck + video URL by **21 Dec 2026**.
@@ -66,8 +68,8 @@
 
 ## Checklist
 
-- [ ] Slides 1–11 built with exact numbers + data disclaimers on data slides
-- [ ] Mock-up collage (slide 10) inserted from `../03_Mockup_Team/exports/`
+- [ ] Slides 1–13 built with exact numbers + data disclaimers on data slides
+- [ ] Mock-up slides 10–12 show all six screens clearly
 - [ ] All 10 members confirmed speaker parts; names/matric listed on title/closing slides
 - [ ] Rehearsal done; handoffs smooth; timing 10–12 min
 - [ ] Video recorded (all 10 voices audible), uploaded, URL tested and saved
